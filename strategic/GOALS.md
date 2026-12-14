@@ -86,7 +86,7 @@ model is self-sustaining.
 ## What This File Is Not
 
 This file does not contain projects, timelines, or deliverables.
-Those live in PROJECTS.md and CONTEXT.md. GOALS.md is the compass.
+Use tactical/PROJECTS.md and tactical/CONTEXT.md to locate live project evidence. GOALS.md is the compass.
 It tells you which direction to walk. It does not tell you which
 step to take next.
 

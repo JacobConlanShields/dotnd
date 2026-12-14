@@ -1,23 +1,5 @@
-# Learned Patterns
-## What works — observed across projects and sessions
+# Shared lessons
 
-Append only. Each entry should include the date, what was observed,
-and why it matters.
+Follow [the memory method](../MEMORY.md). Look for current, sanitized methods in the authorized private hub. Keep technical workarounds in the relevant project until their scope is verified. New operational entries belong there.
 
----
-
-### 2026-04-01
-**Flat files over frameworks.** Jake's website, agent config, and
-knowledge management all use flat files with no build step. This is
-not a limitation — it is a design choice. Propose flat-file
-solutions first. Only introduce build tools or frameworks when the
-goal cannot be reached without them.
-
-**Early wins sustain momentum.** Sequence deliverables so that
-visible progress arrives in the first session of any new project.
-Abstract foundations without visible output lose engagement.
-
-**Separated transcripts for podcast production.** Adobe Premiere
-has a bug where the guest audio track (A2) does not transcribe in
-combined sequences. Workaround: export per-speaker transcripts from
-separated tracks.
+The [initial examples](https://github.com/JacobConlanShields/jcs-agent-dna/blob/679847b10b770ec79cab3dc9052ba2f3fd698999/tactical/patterns/learned-patterns.md) document earlier experience. Verify local conditions before reusing them.

@@ -1,37 +1,7 @@
-# OpenClaw Adapter
-## How to load jcs-agent-dna into OpenClaw / Cline
+# OpenClaw
 
-OpenClaw reads AGENTS.md from the workspace root and follows file
-references within it.
+Follow [project setup](project.md). Preserve existing instructions. Include this in the workspace AGENTS.md.
 
-### Setup
+> Follow .jcs-agent-dna/tactical/START.md at the revision recorded by this project. If the checkout is unavailable, report the gap and limit work to safe reversible preparation.
 
-In your OpenClaw workspace, create or update AGENTS.md to reference
-the jcs-agent-dna submodule:
-
-```bash
-git submodule add https://github.com/JacobConlanShields/jcs-agent-dna .jcs-agent-dna
-```
-
-Then in your workspace AGENTS.md:
-
-```
-# Agent Configuration
-
-Read and internalize all files in .jcs-agent-dna/ according to the tier
-system defined there. Constitutional files are immutable. Strategic
-files guide behavior. Tactical files provide current context.
-
-File load order:
-Follow .jcs-agent-dna/tactical/START.md in order, including constitutional/BOUNDARIES.md and tactical/MEMORY.md.
-
-
-Project-specific instructions follow below.
-```
-
-### Notes
-
-OpenClaw's AGENTS.md is the natural entry point. The jcs-agent-dna
-AGENTS.md (in strategic/) contains the operating rules. The
-workspace AGENTS.md acts as a loader that points to the submodule
-and adds project context.
+Verify in a fresh session that the agent can identify the project key, governing revision, authority file and private handoff procedure. Keep private records out of shared tool configuration.
