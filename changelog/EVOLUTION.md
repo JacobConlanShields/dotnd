@@ -281,3 +281,17 @@ only moved. The PENDING REVIEW section is never compressed.
 [2026-12-14] [AGENTS.md, tactical/START.md, adapters] [TACTICAL] Added a shared startup sequence and private decision routing.
 Why: Project agents need consistent authority checks and access to relevant precedent across tools.
 Risk: Private access or the pinned checkout may be missing. Flag incomplete context and defer dependent commitments. Revert the integration commit to restore previous entry points.
+
+## 2026-12-14 · Cohesion review
+
+[2026-12-14] [START, adapters, routing and governance] [TACTICAL] Consolidate startup and clarify source ownership. The operational decision and intake templates above remain historical. Keep live records in authorized private systems.
+Why: Divergent reading orders, outdated examples and a moving API source could produce different behavior for the same project.
+Risk: A missing pin or private permission may interrupt dependent work. Verify the revision and surface the missing prerequisite.
+
+[2026-12-14] [MEMORY, PROJECTS, CONTEXT, CHECKIN] [TACTICAL] Separate public method from private operating state. Link earlier plans for historical use.
+Why: Dated project assumptions cannot establish current priorities, spending authority or integrations.
+Risk: Agents may need current evidence from a restricted source. Preserve scope and report missing context.
+
+[2026-12-14] [USER, SPIRIT, AGENTS, SOUL, GOALS] [STRATEGIC] Consolidate working preferences, articulate creative judgment and align learning with private records.
+Why: A placeholder and competing instructions obscured which choices belonged to Jake.
+Risk: Interpretation may drift. Constitutional authority controls. Review against actual work and preserve prior history.

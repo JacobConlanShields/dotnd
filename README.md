@@ -1,73 +1,21 @@
-# jcs-agent-dna
+# JCS Agent DNA
 
-Agent configuration files for Jacob Conlan Shields.
+A shared operating guide for agents working on Jake's projects. [Start here](AGENTS.md). The [startup protocol](tactical/START.md) defines required files, project context, decision authority and handoff.
 
-This repo is the source of truth for how AI agents operate on my
-behalf — across projects, across tools, across time. The files are
-plain markdown. The structure is designed to survive framework churn.
+| Question | Read |
+| --- | --- |
+| What must remain consistent? | [Identity](constitutional/IDENTITY.md), [voice](constitutional/VOICE.md) and [authority](constitutional/BOUNDARIES.md) |
+| What is the work for? | [Goals](strategic/GOALS.md) and [creative judgment](strategic/SPIRIT.md) |
+| How should agents operate? | [Operating habits](strategic/SOUL.md), [decisions](strategic/AGENTS.md), [reasoning](strategic/EPISTEMOLOGY.md) and [working preferences](strategic/USER.md) |
+| How does work carry forward? | [Projects](tactical/PROJECTS.md), [context](tactical/CONTEXT.md), [memory](tactical/MEMORY.md) and [reviews](tactical/CHECKIN.md) |
+| What informed the system? | [Canon](tactical/CANON.md) and [change history](changelog/EVOLUTION.md) |
 
----
+## Install and verify
 
-## Structure
+Use [project setup](tactical/adapters/project.md) and the adapter for [Claude Code](tactical/adapters/claude-code.md), [Cursor](tactical/adapters/cursor.md), [OpenClaw](tactical/adapters/openclaw.md) or [API workflows](tactical/adapters/n8n-api.md). Codex starts from project AGENTS.md. Keep the public submodule pinned and private records outside the project tree.
 
-```
-jcs-agent-dna/
-├── constitutional/        ← Who I am. Never changes.
-│   ├── IDENTITY.md        ← Values, aesthetic, philosophy
-│   ├── VOICE.md           ← Writing style and tone
-│   └── BOUNDARIES.md      ← Hard limits and non-negotiables
-├── strategic/             ← How agents operate. Changes slowly.
-│   ├── SOUL.md            ← Subconscious operating layer
-│   ├── AGENTS.md          ← Decision-making and operating rules
-│   ├── USER.md            ← How to work with me
-│   ├── GOALS.md           ← North star, mission, values
-│   ├── EPISTEMOLOGY.md    ← How I think and reason
-│   └── SPIRIT.md          ← Why we build what we build
-├── tactical/              ← Current state. Changes freely.
-│   ├── CONTEXT.md         ← Active projects, tools, timeline
-│   ├── CANON.md           ← Intellectual inputs and references
-│   ├── MEMORY.md          ← Running memory across sessions
-│   ├── CHECKIN.md         ← Weekly check-in operational spec
-│   ├── PROJECTS.md        ← Operational hub, cross-project links
-│   ├── adapters/          ← Per-agent-framework setup guides
-│   └── patterns/          ← Learned patterns and anti-patterns
-├── changelog/
-│   └── EVOLUTION.md       ← Append-only log of all changes
-├── CONTRIBUTING.md        ← Rules for modifying this system
-└── README.md              ← This file
-```
+Run `python3 verify.py` from this checkout. During review use `python3 verify.py origin/main` to check protected files against the base revision. Run `node test-adapter.cjs` to exercise the documented loader offline. Neither check needs a private checkout.
 
----
+## Governance
 
-## Tiers
-
-**Constitutional** — defines identity and voice. Human-edit only.
-No agent PRs accepted against these files.
-
-**Strategic** — defines operating philosophy and working rules.
-Agents may propose changes via PR. Jake approves before merge.
-
-**Tactical** — defines current context, adapters, and patterns.
-Agents may self-merge additive-only changes. All changes logged.
-
-See CONTRIBUTING.md for full rules.
-
----
-
-## Using in a project
-
-Begin with [AGENTS.md](AGENTS.md). The [startup sequence](tactical/START.md) governs every adapter. See [project setup](tactical/adapters/project.md) for installation and updates. Only the public rules travel with a project. Authorized agents retrieve private decisions separately.
-
----
-
-## Philosophy
-
-The system is built on three premises:
-
-1. Markdown is universal. Every agent reads plain text.
-2. Identity is durable. Tools change. Who I am does not.
-3. Self-improvement is governed. Agents can make the system better.
-   They cannot make it different.
-
-The constitutional layer is the barbell — kept rigid so everything
-else can be flexible.
+Jake alone edits the constitution. Agents propose strategic changes for Jake's approval. [Contribution rules](CONTRIBUTING.md) govern tactical changes and exceptions. Only public-safe change descriptions go in EVOLUTION.md. Its historical templates do not authorize public decision logging. Project evidence remains with the project. The private hub holds the registry, decisions, receipts and shared lessons.

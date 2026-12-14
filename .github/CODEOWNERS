@@ -1,4 +1,4 @@
-# CODEOWNERS — dotnd
+# CODEOWNERS — jcs-agent-dna
 #
 # Constitutional files require Jake's explicit approval.
 # Strategic files require Jake's explicit approval.
@@ -6,11 +6,14 @@
 # self-merge additive-only changes.
 
 # Constitutional — human-only changes
-/constitutional/    @YOURUSER
+/constitutional/    @JacobConlanShields
 
 # Strategic — agent proposes, human approves
-/strategic/         @YOURUSER
+/strategic/         @JacobConlanShields
 
 # Changelog — append-only, anyone can add
 # (but reviewed for accuracy)
-/changelog/         @YOURUSER
+/changelog/         @JacobConlanShields
+
+/CONTRIBUTING.md    @JacobConlanShields
+/.github/CODEOWNERS @JacobConlanShields

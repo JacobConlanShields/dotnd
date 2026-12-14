@@ -125,7 +125,7 @@ at Level 1. The system that followed the rules is the same system
 that changed them.
 
 This is not metaphor. It is the literal architecture of
-EVOLUTION.md, the decision log, the quarterly review, and the
+the public change history, the private decision log, the quarterly review, and the
 self-improvement protocol. The loop already exists. This section
 names its structure.
 

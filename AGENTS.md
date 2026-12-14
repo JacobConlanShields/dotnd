@@ -1,5 +1,5 @@
 # JCS operating system
 
-Start with [the operating protocol](tactical/START.md) in this checkout, then CONTRIBUTING.md. The project key is jcs-agent-dna. Read constitutional/BOUNDARIES.md before action. Constitutional edits belong to Jake. Strategic changes require his approval. Preserve the append-only evolution history.
+Project key: `jcs-agent-dna`. Follow [tactical/START.md](tactical/START.md) from this root. Read [CONTRIBUTING.md](CONTRIBUTING.md) before changes. Jake alone edits constitutional files. Strategic changes require his approval.
 
-Use the tiered paths in START.md for current guidance. Root USER.md adds working preferences. Root GOALS.md and PROJECTS.md are historical snapshots. Keep operational history, private decisions, repository inventories and credentials outside this public repository. Log only public-safe system changes in changelog/EVOLUTION.md.
+The tiered documents are authoritative. Root GOALS.md, PROJECTS.md and USER.md are navigation links. Keep operational history, private decisions and repository inventories outside public DNA. Append public-safe system changes to changelog/EVOLUTION.md. Its older operational templates are historical.
