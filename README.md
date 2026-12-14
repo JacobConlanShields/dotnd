@@ -54,48 +54,9 @@ See CONTRIBUTING.md for full rules.
 
 ---
 
-## Using in a Project
+## Using in a project
 
-Add as a git submodule:
-
-```bash
-git submodule add https://github.com/YOURUSER/jcs-agent-dna .jcs-agent-dna
-git commit -m "Add jcs-agent-dna agent config"
-```
-
-Then configure your agent to read from `.jcs-agent-dna/`. See
-`tactical/adapters/` for framework-specific setup.
-
-Update to latest:
-
-```bash
-cd .jcs-agent-dna && git pull origin main && cd ..
-git add .jcs-agent-dna && git commit -m "Update jcs-agent-dna"
-```
-
-Clone a project with submodules:
-
-```bash
-git clone --recurse-submodules https://github.com/YOURUSER/project
-```
-
----
-
-## Fallback: Pull Script
-
-If submodules are not available or practical:
-
-```bash
-#!/bin/bash
-BASE="https://raw.githubusercontent.com/YOURUSER/jcs-agent-dna/main"
-mkdir -p .jcs-agent-dna/{constitutional,strategic,tactical}
-curl -sL "$BASE/constitutional/IDENTITY.md" > .jcs-agent-dna/constitutional/IDENTITY.md
-curl -sL "$BASE/constitutional/VOICE.md" > .jcs-agent-dna/constitutional/VOICE.md
-curl -sL "$BASE/strategic/SOUL.md" > .jcs-agent-dna/strategic/SOUL.md
-curl -sL "$BASE/strategic/AGENTS.md" > .jcs-agent-dna/strategic/AGENTS.md
-curl -sL "$BASE/tactical/CONTEXT.md" > .jcs-agent-dna/tactical/CONTEXT.md
-curl -sL "$BASE/tactical/CANON.md" > .jcs-agent-dna/tactical/CANON.md
-```
+Begin with [AGENTS.md](AGENTS.md). The [startup sequence](tactical/START.md) governs every adapter. See [project setup](tactical/adapters/project.md) for installation and updates. Only the public rules travel with a project. Authorized agents retrieve private decisions separately.
 
 ---
 

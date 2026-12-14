@@ -277,3 +277,7 @@ window efficiency, entries older than 12 months with no pending
 pattern flags may be archived to EVOLUTION_ARCHIVE.md. The
 archive maintains the append-only guarantee — nothing is deleted,
 only moved. The PENDING REVIEW section is never compressed.
+
+[2026-12-14] [AGENTS.md, tactical/START.md, adapters] [TACTICAL] Added a shared startup sequence and private decision routing.
+Why: Project agents need consistent authority checks and access to relevant precedent across tools.
+Risk: Private access or the pinned checkout may be missing. Flag incomplete context and defer dependent commitments. Revert the integration commit to restore previous entry points.

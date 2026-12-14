@@ -12,12 +12,15 @@ and concatenate them into the system prompt:
 
 ```javascript
 // n8n Function node or HTTP Request nodes
-const baseUrl = 'https://raw.githubusercontent.com/YOURUSER/jcs-agent-dna/main';
+const baseUrl = 'https://raw.githubusercontent.com/JacobConlanShields/jcs-agent-dna/main';
 
 const files = [
   'constitutional/IDENTITY.md',
   'constitutional/VOICE.md',
+  'constitutional/BOUNDARIES.md',
   'strategic/SOUL.md',
+  'strategic/EPISTEMOLOGY.md',
+  'tactical/START.md',
   'tactical/MEMORY.md',
   'strategic/SPIRIT.md',
   'strategic/GOALS.md',
@@ -31,28 +34,18 @@ const files = [
 let systemPrompt = '';
 for (const file of files) {
   const response = await fetch(`${baseUrl}/${file}`);
+  if (!response.ok) throw new Error(file + " unavailable");
   systemPrompt += await response.text() + '\n\n---\n\n';
 }
 
 // Use systemPrompt as the system message in your API call
 ```
 
-### Token budget
+### Context budget
 
-Loading all files may exceed token limits on some models. Priority
-order if you must trim:
+Keep all constitutional files and the startup protocol. Load relevant project records separately in authorized private sessions. Defer work that requires unavailable context.
 
-1. IDENTITY.md (constitutional — always load)
-2. AGENTS.md (strategic — operating rules)
-3. PROJECTS.md (tactical — current project state)
-4. CONTEXT.md (tactical — constraints and tool stack)
-5. VOICE.md (constitutional — if generating text output)
-6. SOUL.md (strategic — if agent needs operating philosophy)
-7. MEMORY.md (tactical — accumulated memory and anti-patterns)
-8. GOALS.md (strategic — if agent needs north star context)
-9. CANON.md (tactical — only if intellectual context is relevant)
-
-### Notes
+## Notes
 
 For the Telegram bot (@dabbod_bot), the system prompt is set in
 the n8n workflow that handles incoming messages. Update the workflow
